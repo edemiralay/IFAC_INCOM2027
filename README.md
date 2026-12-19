@@ -2,13 +2,13 @@
 
 ## Supplementary materials
 
-This repository contains supplementary materials for the conference paper *A Conceptual Framework for Human–Robot Task Assignment in Collaborative Assembly* by Enes Demiralay, Yüksel Değirmencioğlu Demiralay, Dilara Karaoğlan, and Sotirios Panagou.
+This repository provides supplementary materials for the conference paper *A Conceptual Framework for Human–Robot Task Assignment in Collaborative Assembly* by Enes Demiralay, Yüksel Değirmencioğlu Demiralay, Dilara Karaoğlan, and Sotirios Panagou.
 
-The paper presents preliminary findings from a broader systematic literature review (SLR) of human–robot task assignment in collaborative assembly. It organizes the identified characteristics into three domains, Task, Robot, and Human, and proposes a four-stage framework linking task and resource characterization, compatibility assessment, task assignment, and performance evaluation. The files provided here document the literature search, the preliminary classification, and selected studies discussed in the paper.
+The paper presents preliminary conceptual findings from a broader systematic literature review (SLR) of human–robot task assignment in collaborative assembly. It organizes relevant characteristics into three domains, Task, Robot, and Human, and proposes a four-stage framework comprising task and resource characterization, task–resource compatibility assessment, task assignment, and performance evaluation.
 
 ## Literature search and screening
 
-The literature search was conducted in Scopus using three groups of terms covering human–robot collaboration, task assignment and related characteristics, and manufacturing or assembly applications. The publication selection process was reported with reference to PRISMA 2020.
+The literature search was conducted in Scopus using three groups of terms related to human–robot collaboration, task assignment and relevant characteristics, and manufacturing or assembly applications. The selection process was reported with reference to PRISMA 2020. The counts below reproduce the selection diagram in the conference paper.
 
 | Selection stage | Records remaining | Records removed |
 |---|---:|---:|
@@ -17,25 +17,24 @@ The literature search was conducted in Scopus using three groups of terms coveri
 | Language screening | 1,441 | 33 |
 | Document-type screening | 654 | 787 |
 | Title and abstract screening | 426 | 228 |
-| Full texts assessed for eligibility | 412 | 13 not retrieved; 1 retracted |
-| Publications reported as retained | **348** | **64 reported as excluded at full-text assessment** |
+| Full texts reported as assessed for eligibility | 412 | 13 not retrieved; 1 retracted |
+| Publications reported as retained | **348** | **64 reported as excluded after full-text assessment** |
 
-These figures follow the selection diagram in the conference paper. The final 64 exclusion decisions have not been reconciled with individual publication records in the available working files. The publication register therefore records the source references and their access status, but does not identify an independently verified set of 348 included publications. The reported exclusion count should not be treated as a completed publication-level screening record.
+A subsequent bibliographic check identified one repeated publication among the 426 records remaining after title and abstract screening. The deduplicated register therefore contains 425 unique entries, of which 411 correspond to records previously marked as having available full texts. This reconciliation does not alter the screening figures reported in the conference paper. The individual decisions underlying the 64 reported full-text exclusions have not yet been recovered, so the 348 retained publications cannot currently be identified with sufficient confidence from the available records.
 
-## Files
+## Supplementary files
 
 | File | Contents |
 |---|---|
-| [01_Publication_Register.xlsx](01_Publication_Register.xlsx) | Screening summary and the 426 records retained after title and abstract screening, including publication identifiers and recorded full-text availability. Final eligibility fields are left unverified where supporting decisions are unavailable. |
-| [02_Preliminary_Taxonomy.xlsx](02_Preliminary_Taxonomy.xlsx) | The nine categories shown in Figure 2, together with definitions from the working characteristic dictionary. |
-| [03_Selected_Literature_Evidence.xlsx](03_Selected_Literature_Evidence.xlsx) | The eight illustrative studies presented in Table 1 and a separate set of previously recorded, page-referenced evidence entries for four publications. |
+| [01_Publication_Register.xlsx](01_Publication_Register.xlsx) | Deduplicated register of 425 publications, with record IDs, titles, Scopus author names, publication years, and DOIs. This is a bibliographic register, not a verified list of the 348 retained publications. |
+| [02_Preliminary_Taxonomy.xlsx](02_Preliminary_Taxonomy.xlsx) | Preliminary classification presented in Figure 2, covering three domains, nine categories, and 27 characteristics. The accompanying descriptions explain each characteristic and its relevance to task assignment. |
 
-## Interpretation of the data
+## Interpretation and scope
 
-The taxonomy is a preliminary organization of characteristics relevant to task assignment. The working dictionary and historical evidence records should not be interpreted as a completed classification of every publication identified during screening. Similarly, the presence of an access record does not establish that a paper satisfied the final inclusion criteria. Where a characteristic has not been coded, the absence of a mark does not indicate that the characteristic is absent from the paper.
+The taxonomy describes characteristics that may inform task–resource compatibility and subsequent assignment decisions. It is presented as a preliminary conceptual classification rather than a completed publication-level synthesis of the broader SLR. The absence of a characteristic from an individual record should not be interpreted as evidence that the corresponding paper does not address it.
 
-The conference paper reports the proposed classification and framework rather than a complete publication-level synthesis. A more detailed analysis will require reconciliation of the remaining eligibility decisions and verification of individual characteristics against the full texts.
+The comprehensive literature matrix and final full-text eligibility register remain under development. Any subsequent changes to the selection counts or classification will require reconciliation with the underlying publication records.
 
 ## Citation
 
-When referring to the classification or conceptual framework, please cite the accompanying conference paper. These files provide supporting records and should be read alongside the manuscript.
+When referring to the classification or proposed framework, please cite the accompanying conference paper. The supplementary files provide context for the preliminary analysis and should be read alongside the manuscript.
