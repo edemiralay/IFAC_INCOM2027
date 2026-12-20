@@ -33,7 +33,7 @@ A subsequent bibliographic check identified one repeated publication among the 4
 
 The taxonomy describes characteristics that may inform task–resource compatibility and subsequent assignment decisions. It is presented as a preliminary conceptual classification rather than a completed publication-level synthesis of the broader SLR. The absence of a characteristic from an individual record should not be interpreted as evidence that the corresponding paper does not address it.
 
-The comprehensive literature matrix and final full-text eligibility register remain under development. The 348-paper working selection is provided for transparency but must not be treated as an independently verified final SLR sample. Any changes to screening counts or classification require reconciliation with the underlying records.
+The comprehensive literature matrix and final full-text eligibility register remain under development. The 348-paper working selection is provided for transparency but must not be treated as an independently verified final SLR sample. Any changes to screening counts or classification require reconciliation with the underlying publication records.
 
 ## Citation
 
