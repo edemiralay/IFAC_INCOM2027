@@ -20,20 +20,20 @@ The literature search was conducted in Scopus using three groups of terms relate
 | Full texts reported as assessed for eligibility | 412 | 13 not retrieved; 1 retracted |
 | Publications reported as retained | **348** | **64 reported as excluded after full-text assessment** |
 
-A subsequent bibliographic check identified one repeated publication among the 426 records remaining after title and abstract screening. The deduplicated register therefore contains 425 unique entries, of which 411 correspond to records previously marked as having available full texts. This reconciliation does not alter the screening figures reported in the conference paper. The individual decisions underlying the 64 reported full-text exclusions have not yet been recovered, so the 348 retained publications cannot currently be identified with sufficient confidence from the available records.
+A subsequent bibliographic check identified one repeated publication among the 426 records remaining after title and abstract screening. The deduplicated register therefore contains 425 unique entries, of which 411 correspond to records previously marked as having available full texts. A newly reconstructed working selection of **348 publications** was assembled from those 411 records, with **63 proposed full-text exclusions after deduplication**. The historical paper-level decisions behind the **64 exclusions originally reported in the conference paper have not been recovered**, and this reconstructed selection has not undergone complete independent full-text verification. Thus, the 348-paper file is **provisional**, not a confirmed recovery of the original 348-paper sample. The screening counts above are the numbers reported in the conference paper, not independently revalidated totals.
 
 ## Supplementary files
 
 | File | Contents |
 |---|---|
-| [01_Publication_Register.xlsx](01_Publication_Register.xlsx) | Deduplicated register of 425 publications, with record IDs, titles, Scopus author names, publication years, and DOIs. This is a bibliographic register, not a verified list of the 348 retained publications. |
+| [01_Publication_Register.xlsx](01_Publication_Register.xlsx) | Reconstructed **provisional 348-paper working selection**, with record IDs, titles, Scopus author names, publication years, and DOIs. This does not establish the identity of the historical retained publications. |
 | [02_Preliminary_Taxonomy.xlsx](02_Preliminary_Taxonomy.xlsx) | Preliminary classification presented in Figure 2, covering three domains, nine categories, and 27 characteristics. The accompanying descriptions explain each characteristic and its relevance to task assignment. |
 
 ## Interpretation and scope
 
 The taxonomy describes characteristics that may inform task–resource compatibility and subsequent assignment decisions. It is presented as a preliminary conceptual classification rather than a completed publication-level synthesis of the broader SLR. The absence of a characteristic from an individual record should not be interpreted as evidence that the corresponding paper does not address it.
 
-The comprehensive literature matrix and final full-text eligibility register remain under development. Any subsequent changes to the selection counts or classification will require reconciliation with the underlying publication records.
+The comprehensive literature matrix and final full-text eligibility register remain under development. The 348-paper working selection is provided for transparency but must not be treated as an independently verified final SLR sample. Any changes to screening counts or classification require reconciliation with the underlying records.
 
 ## Citation
 
